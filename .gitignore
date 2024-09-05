@@ -1,0 +1,4 @@
+lib/
+zig-out/
+.zig-cache/
+todo.todo
